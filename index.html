@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .container{
+      background-color: aqua;
+      width: 100vw;
+      height: 100vh;
+      border: 10px;
+      margin: 0;
+
+    }
+    .div1{
+      width: auto;
+    position: absolute;
+    top: 20vw;
+    left: 50vh;
+    bottom: 20vh;
+    right: 30vw;
+      background-color: azure;
+      text-align: center;
+      padding: 20px;
+      border-radius: 20px;
+    }
+    #b1{
+      background-color: black;
+      color: white;
+      margin: 5px;
+      
+    }
+        #b2{
+      background-color: black;
+      color: white;
+    }
+    #b3{
+      background-color: black;
+      color: white;
+    }
+    h1{
+      text-align: center;
+      margin-bottom: 30px;
+
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="h1">APP COUNTER</h1>
+    <div class="div1">
+      <h1 id="count">0</h1>
+      <button onclick="inc()" id="b1">INCREASE</buttton>
+      <button onclick="dec()" id="b2">DECREASE</button>
+      <button onclick="res()" id="b3">RESET</button>
+
+    </div>
+  </div>
+  <script defer>
+    let count=0;
+
+    function inc(){
+        count++;
+
+      document.getElementById('count').innerText=count;
+
+    }
+        function dec(){
+        count--;
+
+      document.getElementById('count').innerText=count;
+
+    }
+    function res(){
+        count=0;
+
+      document.getElementById('count').innerText=count;
+
+    }
+
+  </script>
+</body>
+</html>
